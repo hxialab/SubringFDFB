@@ -1,0 +1,9 @@
+/build/
+/build-*/
+/cmake-build-*/
+compile_commands.json
+.cache/
+.vscode/
+.DS_Store
+*.swp
+*~
