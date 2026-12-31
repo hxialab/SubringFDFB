@@ -1,6 +1,6 @@
 # SubringFDFB
 
-SubringFDFB is a C++ proof-of-concept implementation for the paper [Efficient and Compact Full-Domain Functional Bootstrapping via Subring Folding](https://doi.org/10.46586/tches.v2025.i4.737-762).
+SubringFDFB is a C++ proof-of-concept implementation for the paper [Efficient and Compact Full-Domain Functional Bootstrapping via Subring Folding](https://doi.org/10.46586/tches.v2025.i4.737-762) (updated version on [IACR ePrint 2026/3672](https://eprint.iacr.org/2026/3672)).
 
 This is academic research code, and its random number generator is not cryptographically secure.
 
